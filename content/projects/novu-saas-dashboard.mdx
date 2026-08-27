@@ -1,0 +1,77 @@
+---
+title: "Novu — SaaS Dashboard"
+category: saas
+categoryLabel: SaaS
+tags: ["SaaS", "Figma", "Tailwind"]
+year: "2025"
+image: "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=900&q=80"
+summary: "Complete redesign of a B2B notification platform. Reduced cognitive load by 40% and improved trial-to-paid conversion."
+client: "Novu Inc."
+role: "Lead UI/UX Designer"
+timeline: "Jan – Feb 2025"
+deliverables: ["Figma", "HTML/CSS"]
+---
+
+## The brief
+
+Novu is a B2B notification infrastructure platform — it lets developers route, manage, and monitor notifications across email, SMS, push, and in-app channels. The product was technically solid, but the dashboard had grown organically over two years without a coherent design strategy. By early 2025, the team were seeing high churn in the 14-day trial window and receiving consistent feedback that the platform was "powerful but overwhelming."
+
+My mandate was simple: fix the first-hour experience without rebuilding the product from scratch. The budget was fixed and the engineering team had six weeks to ship.
+
+> "We're losing users in the first 20 minutes. They sign up, see the dashboard, and just bounce. The product does exactly what they need — they just can't find it."
+
+## Discovery & research
+
+### User interviews
+
+I ran 9 user interviews with a mix of current paying customers and recently churned trial users. The sessions were 45-minute moderated usability tests combined with post-task interviews. Key findings:
+
+- 7 of 9 users couldn't locate the "Workflows" section without help during their first session
+- The notification log and the analytics panel were confused for one another by 5 users
+- The sidebar had 14 top-level navigation items — users reported feeling "unsure where to start"
+- Trial users specifically wanted a "get your first notification live" path, not a feature overview
+
+### Heuristic audit
+
+I ran a full Nielsen heuristic evaluation of the existing interface and identified 23 violations across 6 categories. The most critical were around visibility of system status, recognition over recall, and error prevention in the workflow builder.
+
+## Design strategy
+
+Based on the research, I built the redesign around three principles: progressive disclosure, opinionated navigation, and goal-first onboarding.
+
+## Process
+
+### Week 1–2 · Information architecture
+
+I ran a card sorting exercise with 12 participants to rebuild the navigation taxonomy from scratch. The 14-item sidebar collapsed to 6 primary destinations. I then produced low-fidelity wireframes in Figma for the 8 most-visited screens, running rapid async reviews with the product team using Loom walkthroughs.
+
+## Key design decisions
+
+### Collapsing the sidebar
+
+The original sidebar mixed primary destinations with contextual actions and account settings indiscriminately. I applied a strict three-tier hierarchy: primary navigation (6 items, always visible), contextual actions (appear in a right panel when relevant), and account/settings (collapsed under an avatar menu).
+
+### The onboarding checklist
+
+Rather than a product tour, I designed a persistent but dismissible checklist embedded in the dashboard home. Three steps: connect a channel, create a workflow, send a test notification. Each step launches an inline mini-wizard that completes within the dashboard without breaking context.
+
+### Empty states as teachers
+
+Every empty state in the old design was a blank panel. In the redesign, each empty state includes a one-sentence explanation of what the section does, a primary CTA, and a secondary link to documentation.
+
+## Results
+
+The redesign shipped in week 6, exactly on schedule.
+
+- **SUS score:** 54 → 82 (+28 points)
+- **Trial-to-paid conversion rate:** +27%
+- **Onboarding completion (3-step flow):** 21% → 68%
+- **Support tickets (onboarding-related):** −35%
+- **Average time to first workflow created:** 18 min → 4 min
+- **Post-launch NPS:** 4.8/5
+
+> "Eliott completely changed how we think about our onboarding. The checklist alone added 6 figures to our ARR in the first quarter. Exceptionally thorough process and a pleasure to work with."
+
+## Reflections
+
+The biggest lesson from this project: most SaaS UX problems aren't about aesthetics, they're about information architecture. The product was capable — users just couldn't find the value fast enough.
